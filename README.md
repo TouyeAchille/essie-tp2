@@ -1,1 +1,130 @@
-# essie-tp2
+# TP2 – IoT System with MQTT + DHT22 + LCD + Cloud Integration
+
+## 🎯 Objective
+
+In this practical lab, students will build a complete IoT system using:
+
+- ESP32
+- DHT22 sensor (Temperature & Humidity)
+- LCD 16x2 (I2C)
+- MQTT Protocol
+- Adafruit IO Cloud Dashboard
+
+Students will:
+
+* Read sensor data
+* Display data locally on LCD
+* Send data to cloud using MQTT
+* Visualize data on mobile dashboard
+
+This is a complete real-world IoT architecture.
+
+---
+
+# 🏗 System Architecture
+
+```
+DHT22
+   ↓
+ESP32 (MCU)
+   ├── LCD Display (Local Monitoring)
+   └── MQTT → Adafruit IO Cloud
+                ↓
+            Mobile Dashboard
+```
+
+---
+
+# Required Components (Student Task)
+
+Students must:
+
+1. Add **ESP32 board**
+2. Add **DHT22 sensor**
+3. Add **LCD1602 I2C**
+4. Add **Breadboard**
+5. Connect all components properly
+6. Configure WiFi connection
+7. Configure MQTT connection
+8. Write MicroPython program
+9. Run simulation and test cloud publishing
+
+---
+
+# 💻 Software Requirements
+
+Students must write a MicroPython program that:
+
+### Connects to WiFi
+
+### Connects to MQTT Broker (Adafruit IO)
+     add this step when connect to server to prevent automatic deconnection
+     try:
+        client.publish(MQTT_TOPIC1, str(temp))
+        client.publish(MQTT_TOPIC2, str(hum))
+    except:
+        print("MQTT lost — reconnecting...")
+        client.connect()
+  
+### Reads temperature & humidity from DHT22
+   Add this inside the loop to add fluctuations:
+   
+   variation_temp = random.uniform(-0.5, 0.5)
+   variation_hum = random.uniform(-1, 1)
+   
+   temp = sensor.temperature() + variation_temp
+   hum = sensor.humidity() + variation_hum
+
+### Displays data on LCD
+
+### Publishes data to cloud using MQTT
+
+
+---
+
+## 🔥 Example Output on LCD
+
+```
+T:24.5C
+H:60%
+```
+
+---
+
+# Cloud Visualization
+
+Students must:
+
+1. Create a Dashboard
+2. Add:
+
+   * Gauge for Temperature and Humidity
+   * Slider for Temperature and Humidity 
+   * Line Chart for Temperature and Humidity
+     
+3. Link widgets to MQTT feeds
+
+Mobile access:
+
+```
+https://io.adafruit.com
+```
+
+Or Install itsaSNAP by adafruit for students with ios phone only
+
+
+# Learning Outcomes
+
+After completing TP2, students understand:
+
+✅ Sensor integration
+✅ Embedded programming
+✅ MQTT communication
+✅ Cloud IoT architecture
+✅ Real-time monitoring
+✅ Edge + Cloud integration
+
+---
+
+---
+
