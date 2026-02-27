@@ -1,6 +1,6 @@
 # TP2 – IoT System with MQTT + DHT22 + LCD + Cloud Integration
 
-## 🎯 Objective
+## Objective
 
 In this practical lab, students will build a complete IoT system using:
 
@@ -21,7 +21,7 @@ This is a complete real-world IoT architecture.
 
 ---
 
-# 🏗 System Architecture
+# System Architecture
 
 ```
 DHT22
@@ -32,8 +32,6 @@ ESP32 (MCU)
                 ↓
             Mobile Dashboard
 ```
-
----
 
 # Required Components (Student Task)
 
@@ -51,7 +49,7 @@ Students must:
 
 ---
 
-# 💻 Software Requirements
+# Software Requirements
 
 Students must write a MicroPython program that:
 
@@ -79,17 +77,12 @@ Students must write a MicroPython program that:
 
 ### Publishes data to cloud using MQTT
 
-
----
-
-## 🔥 Example Output on LCD
+## Example Output on LCD
 
 ```
 T:24.5C
 H:60%
 ```
-
----
 
 # Cloud Visualization
 
@@ -107,24 +100,6 @@ Students must:
 Mobile access:
 
 ```
-https://io.adafruit.com
+https://io.adafruit.com Or Install `itsaSNAP` by adafruit for students with iOS phone only
 ```
-
-Or Install itsaSNAP by adafruit for students with ios phone only
-
-
-# Learning Outcomes
-
-After completing TP2, students understand:
-
-✅ Sensor integration
-✅ Embedded programming
-✅ MQTT communication
-✅ Cloud IoT architecture
-✅ Real-time monitoring
-✅ Edge + Cloud integration
-
----
-
----
 
