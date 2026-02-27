@@ -19,8 +19,6 @@ Students will:
 
 This is a complete real-world IoT architecture.
 
----
-
 # System Architecture
 
 ```
@@ -56,6 +54,7 @@ Students must write a MicroPython program that:
 ### Connects to WiFi
 
 ### Connects to MQTT Broker (Adafruit IO)
+```
      add this step when connect to server to prevent automatic deconnection
      try:
         client.publish(MQTT_TOPIC1, str(temp))
@@ -63,8 +62,10 @@ Students must write a MicroPython program that:
     except:
         print("MQTT lost — reconnecting...")
         client.connect()
+```
   
 ### Reads temperature & humidity from DHT22
+  ```
    Add this inside the loop to add fluctuations:
    
    variation_temp = random.uniform(-0.5, 0.5)
@@ -72,6 +73,7 @@ Students must write a MicroPython program that:
    
    temp = sensor.temperature() + variation_temp
    hum = sensor.humidity() + variation_hum
+ ```
 
 ### Displays data on LCD
 
@@ -102,4 +104,53 @@ Mobile access:
 ```
 https://io.adafruit.com Or Install `itsaSNAP` by adafruit for students with iOS phone only
 ```
+# Helpful Resources
+
+## LCD Library (MicroPython)
+
+Students can use:
+
+Library source:
+[micropython-i2c-lcd](https://micropython-i2c-lcd.readthedocs.io/en/latest/readme_link.html)
+
+## Wokwi Documentation
+
+[https://docs.wokwi.com/](https://docs.wokwi.com/)
+
+## ESP32 MicroPython Docs
+
+[https://docs.micropython.org/](https://docs.micropython.org/)
+
+# Submission Requirements
+
+Students must submit:
+* Wokwi project link OR project folder
+
+---
+# Helpful Resources
+
+## LCD Library (MicroPython)
+
+Students can use:
+
+Library source:
+[micropython-i2c-lcd](https://micropython-i2c-lcd.readthedocs.io/en/latest/readme_link.html)
+
+## Wokwi Documentation
+
+[https://docs.wokwi.com/](https://docs.wokwi.com/)
+[https://learn.adafruit.com/welcome-to-adafruit-io](https://learn.adafruit.com/welcome-to-adafruit-io)
+
+
+## ESP32 MicroPython Docs
+
+[https://docs.micropython.org/](https://docs.micropython.org/)
+
+# Submission Requirements
+
+Students must submit:
+* Wokwi project link OR project folder
+
+
+
 
